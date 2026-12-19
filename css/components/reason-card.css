@@ -1,0 +1,54 @@
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-4);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.reason-card {
+  position: relative;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  min-height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--dur-fast) var(--ease),
+    background var(--dur-fast) var(--ease);
+}
+
+.reason-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.reason-card__num {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--accent-primary);
+  line-height: 1;
+}
+
+.reason-card__text {
+  display: none;
+  color: var(--text-on-dark);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.reason-card.is-revealed {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+}
+
+.reason-card.is-revealed .reason-card__num {
+  display: none;
+}
+
+.reason-card.is-revealed .reason-card__text {
+  display: block;
+}

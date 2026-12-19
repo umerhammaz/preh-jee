@@ -1,0 +1,42 @@
+.coupons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-4);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.coupon {
+  background: var(--bg-surface);
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: opacity var(--dur-med) var(--ease);
+}
+
+.coupon__title {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+}
+
+.coupon__desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+.coupon.is-redeemed {
+  opacity: 0.55;
+}
+
+.coupon.is-redeemed .coupon__title {
+  text-decoration: line-through;
+}
+
+.coupon__btn[disabled] {
+  cursor: default;
+  opacity: 0.7;
+}

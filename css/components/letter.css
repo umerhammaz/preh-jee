@@ -1,0 +1,40 @@
+.letter__para {
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+  line-height: 1.7;
+}
+
+.letter__greeting {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--accent-deep);
+  margin-bottom: var(--space-5);
+}
+
+.letter__sign {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--accent-deep);
+  text-align: right;
+  margin-top: var(--space-6);
+}
+
+.heart-button.is-beating {
+  animation: heartbeat 0.8s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.14);
+  }
+  50% {
+    transform: scale(0.96);
+  }
+  75% {
+    transform: scale(1.08);
+  }
+}
