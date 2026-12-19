@@ -1,0 +1,13 @@
+.card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--dur-med) var(--ease),
+    transform var(--dur-med) var(--ease);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}

@@ -1,0 +1,12 @@
+.site-footer {
+  background: var(--color-tone-02);
+  color: var(--text-on-dark);
+  padding: var(--space-5) 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  color: var(--text-on-dark);
+  opacity: 0.85;
+}
