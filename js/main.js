@@ -5,6 +5,7 @@ import { initMemoryJar } from "./components/memoryJar.js";
 import { initCoupons } from "./components/coupons.js";
 import { initSecretLetter } from "./components/secretLetter.js";
 import { initFinalSurprise } from "./components/finalSurprise.js";
+import { initHearts } from "./components/hearts.js";
 
 function prefersReducedMotion() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -41,6 +42,7 @@ function init() {
   initCoupons();
   initSecretLetter();
   initFinalSurprise();
+  initHearts();
 }
 
 document.addEventListener("DOMContentLoaded", init);
